@@ -39,3 +39,5 @@ It's simple:
 The jsDelivr CDN regularly updates its cache to reflect any changes made to your icon, so no action is needed. If you desire to update it right away after changing it, you may use jsDelivr's cache purging: https://www.jsdelivr.com/tools/purge
 
 Enter the url of the icon you want to update (as explained above) and click "Purge".
+
+<!-- Auto-update: 2025-10-10T18:29:50.011968 -->
